@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8f8f8;
+    color: #333;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+
+.header {
+    background: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+    padding: 35px 0;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 3px;
+}
+
+.header p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* CONTEÚDO */
+
+main {
+    padding: 50px 0;
+}
+
+.privacy-card {
+    background: #ffffff;
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+}
+
+.privacy-card h2 {
+    font-size: 30px;
+    margin-bottom: 5px;
+    color: #222;
+}
+
+.updated {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.privacy-card h3 {
+    margin-top: 35px;
+    margin-bottom: 12px;
+    color: #222;
+    font-size: 20px;
+}
+
+.privacy-card p {
+    margin-bottom: 15px;
+}
+
+.privacy-card ul {
+    padding-left: 25px;
+    margin: 15px 0 25px;
+}
+
+.privacy-card li {
+    margin-bottom: 8px;
+}
+
+/* CONTATO */
+
+.contact-box {
+    background: #f7f7f7;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.contact-box p {
+    margin-bottom: 8px;
+}
+
+.contact-box p:last-child {
+    margin-bottom: 0;
+}
+
+a {
+    color: #555;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #000;
+}
+
+/* FOOTER */
+
+footer {
+    background: #fff;
+    border-top: 1px solid #eee;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+    color: #777;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 600px) {
+
+    main {
+        padding: 25px 0;
+    }
+
+    .privacy-card {
+        padding: 25px;
+    }
+
+    .privacy-card h2 {
+        font-size: 25px;
+    }
+
+    .privacy-card h3 {
+        font-size: 18px;
+    }
+
+    .header h1 {
+        font-size: 28px;
+    }
+}
